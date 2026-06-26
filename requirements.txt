@@ -1,0 +1,4 @@
+flask
+flask-limiter
+pyjwt
+user-agents
